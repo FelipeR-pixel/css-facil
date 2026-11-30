@@ -47,5 +47,5 @@ h2 {
 
 /* Aplica otro verde a las cajas 1, 4, 7, 10 y 13. */
 .caja-color-2:nth-of-type(3n + 1) {
-  background-color: #c9eccf;
+  background-color: #138a27;
 }
