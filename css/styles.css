@@ -7,7 +7,11 @@ body {
   padding: 0;
 }
 
-.caja-color-1,
+.caja-color-1 {
+  display: grid;
+  height: 180px;
+  border: 1px solid #fff;
+}
 .caja-color-2 {
   display: grid;
   place-items: center;
