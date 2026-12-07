@@ -9,14 +9,24 @@ body {
 
 .caja-color-1 {
   display: grid;
-  height: 180px;
+  height: 500px;
   border: 1px solid #fff;
 }
 .caja-color-2 {
   display: grid;
-  place-items: center;
+  align-items: center;
   min-height: 300px;
   border: 1px solid #fff;
+}
+
+/* Modificar únicamente el botón */
+.caja-color-2 button {
+    width: 200px;
+    justify-self: center;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 .caja-color-1 {
@@ -52,4 +62,33 @@ h2 {
 /* Aplica otro verde a las cajas 1, 4, 7, 10 y 13. */
 .caja-color-2:nth-of-type(3n + 1) {
   background-color: #138a27;
+}
+
+.zonic {
+  position: relative;
+  animation: puesta-escena 5s infinite;
+}
+
+@keyframes puesta-escena {
+  from {left: 0px;}
+  to {left: 1300px;}
+}
+
+.zonic2 {
+  width: 80px;
+  height: 80px;
+  position: relative;
+  animation: arcos 5s infinite;
+}
+
+@keyframes arcos {
+  25%  {left: 20px; bottom: 1px;}
+  50%  {left: 200px; bottom: 140px;}
+  75%  {left: 250px; bottom: 10px;}
+  100% {left: 250px; bottom: 2px;}
+}
+
+.fondo-sonic {
+  background-image: url("../img/fondosonic.gif");
+  min-height: 300px;
 }
